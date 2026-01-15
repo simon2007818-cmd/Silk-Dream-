@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SILK & DREAMS | The Ultimate Nightly Ritual</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --cream: #fdfaf7;
+            --dark: #1a1a1a;
+            --text: #4a4a4a;
+        }
+
+        body { 
+            font-family: 'Montserrat', sans-serif; 
+            margin: 0; 
+            background-color: var(--cream); 
+            color: var(--text); 
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 { font-family: 'Playfair Display', serif; color: var(--dark); letter-spacing: 2px; }
+
+        /* Hero Section */
+        header { 
+            height: 90vh; 
+            background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), 
+                        url('https://images.unsplash.com/photo-1520006447230-bb5963511e91?q=80&w=2000'); 
+            background-size: cover;
+            background-position: center;
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            color: white; 
+            text-align: center; 
+        }
+
+        .hero-content { background: rgba(0,0,0,0.3); padding: 50px; backdrop-filter: blur(5px); }
+        .hero-content h1 { color: white; font-size: 3.5rem; margin-bottom: 10px; }
+        .hero-content p { font-size: 1.2rem; letter-spacing: 3px; text-transform: uppercase; }
+
+        .container { max-width: 1100px; margin: auto; padding: 80px 20px; }
+
+        /* About Section */
+        .about-section { text-align: center; margin-bottom: 100px; }
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; text-align: left; margin-top: 40px; }
+        .about-text { font-size: 0.95rem; color: var(--text); }
+
+        /* Product Section */
+        .product-display { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 50px; }
+        .product-card { background: white; padding: 20px; border: 1px solid #eee; text-align: center; transition: 0.3s; }
+        .product-card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.05); }
+        .product-card img { width: 100%; height: 300px; object-fit: cover; }
+
+        /* Form Section */
+        .form-container { 
+            background: white; 
+            padding: 60px; 
+            border: 1px solid #eee; 
+            max-width: 700px; 
+            margin: 50px auto; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05); 
+        }
+        
+        input, select, textarea { 
+            width: 100%; 
+            padding: 15px; 
+            margin: 15px 0; 
+            border: 1px solid #ddd; 
+            box-sizing: border-box; 
+            font-size: 1rem;
+        }
+
+        .btn { 
+            background: var(--dark); 
+            color: white; 
+            padding: 18px 45px; 
+            text-decoration: none; 
+            display: inline-block; 
+            cursor: pointer; 
+            border: none; 
+            font-size: 1rem; 
+            letter-spacing: 2px; 
+            width: 100%;
+            transition: 0.3s;
+        }
+        .btn:hover { background: var(--gold); }
+
+        footer { text-align: center; padding: 40px; font-size: 0.8rem; color: #999; border-top: 1px solid #eee; }
+
+        @media (max-width: 768px) {
+            .about-grid { grid-template-columns: 1fr; }
+            .hero-content h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="hero-content">
+        <h1>Silk & Dreams</h1>
+        <p>Wake up with Salon-Ready Hair</p>
+        <br>
+        <a href="#order" class="btn" style="width: auto;">START YOUR RITUAL</a>
+    </div>
+</header>
+
+<div class="container">
+    <section class="about-section">
+        <h2>OUR STORY | 品牌故事</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p><strong>The Art of Beauty Sleep</strong></p>
+                <p>At Silk & Dreams, we believe that the most powerful beauty treatment happens while you dream. Born from a passion for European minimalist aesthetics and hair health science, our mission is to transform your nightly rest into a luxurious self-care ritual.</p>
+                <p>We specialize in 100% 6A Grade Mulberry Silk—a natural fiber that breathes with you.</p>
+            </div>
+            <div class="about-text">
+                <p><strong>極致睡眠的修護藝術</strong></p>
+                <p>在 Silk & Dreams，我們深信真正的美，源於一夜好眠中的深度修復。品牌靈感汲取自歐式極簡美學與護髮科學，致力於將您的每一晚，轉化為一場極具儀式感的高級護理。</p>
+                <p>這不僅是一頂睡帽，更是您秀髮的夜間避風港。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="products">
+        <h2 style="text-align: center;">THE COLLECTION</h2>
+        <div class="product-display">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1606757389100-2433069177f1?q=80&w=800" alt="Champagne Gold">
+                <h3>Champagne Gold</h3>
+                <p>HK$ 388</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1584297758172-171804791e1d?q=80&w=800" alt="Pearl White">
+                <h3>Pearl White</h3>
+                <p>HK$ 388</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="form-container">
+        <h2 style="text-align: center;">RESERVE YOURS</h2>
+        <p style="text-align: center; color: #888;">請填寫以下資訊，專員將通過 WhatsApp 聯絡您確認訂單細節及付款方式。</p>
+        
+        <form action="https://formspree.io/f/你的ID" method="POST">
+            <label>Full Name / 姓名</label>
+            <input type="text" name="name" placeholder="E.g. Alexander Wong" required>
+            
+            <label>WhatsApp / 聯絡電話</label>
+            <input type="tel" name="whatsapp" placeholder="用於聯絡確認訂單" required>
+            
+            <label>Preferred Style / 心儀款式</label>
+            <select name="style">
+                <option value="Champagne Gold">Champagne Gold (香檳金)</option>
+                <option value="Pearl White">Pearl White (珍珠白)</option>
+                <option value="Midnight Black">Midnight Black (午夜黑)</option>
+            </select>
+            
+            <label>Shipping Region / 配送地區</label>
+            <select name="region">
+                <option value="Hong Kong">Hong Kong (香港)</option>
+                <option value="Mainland China">Mainland China (中國內地)</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label>Shipping Address / 收貨地址</label>
+            <textarea name="address" rows="3" placeholder="請輸入詳細地址" required></textarea>
+
+            <button type="submit" class="btn">SUBMIT ORDER | 提交下單</button>
+        </form>
+    </section>
+</div>
+
+<footer>
+    &copy; 2024 SILK & DREAMS. All Rights Reserved. <br>
+    Defined by Luxury, Refined by Silk.
+</footer>
+
+</body>
+</html>
